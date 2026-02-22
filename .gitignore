@@ -1,0 +1,28 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Flutter/Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.metadata
+**/build/
+**/.packages
+**/coverage/
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/.pytest_cache/
+
+# Local environment files
+.env
+.env.*
+
+# Local machine/tool folders in this workspace
+Git/
+VoiceClone/
+**/.git.backup/
